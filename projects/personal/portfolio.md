@@ -1,5 +1,5 @@
 ---
-projectImage: experience.png
+projectImage: portfolio.png
 employer: "Sean De Decker"
 projectName: "Portfolio"
 sourceCode: "https://github.com/sdd2001/portfolio"
