@@ -31,10 +31,6 @@ skillStack:
     backgroundColour: "#f8e8e2"
     textColour: "#652915"
     borderColour: "#ddbcb0"
-  - name: "Claude Design"
-    backgroundColour: "#f8e8e2"
-    textColour: "#652915"
-    borderColour: "#ddbcb0"
 ---
 
 Mobile companion to the farm emissions tool,
