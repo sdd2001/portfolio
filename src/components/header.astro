@@ -11,6 +11,7 @@ interface Props {
 
 const { profilePicture, name, about, jobTitle } = Astro.props;
 const linkedInIconHtml = getIconHtml("linkedin-in");
+const githubIconHtml = getIconHtml("github");
 ---
 
 <header class="page-header">
@@ -22,10 +23,15 @@ const linkedInIconHtml = getIconHtml("linkedin-in");
       <div class="button-container">
         <a
           class="header-button"
+          id="linkedin"
           href="https://www.linkedin.com/in/sean-de-decker-03b4a8221/"
         >
           <Fragment class="icon" set:html={linkedInIconHtml} />
           <span class="button-text">Contact on LinkedIn</span>
+        </a>
+        <a class="header-button" id="github" href="https://github.com/sdd2001">
+          <Fragment class="icon" set:html={githubIconHtml} />
+        </a>
         </a>
       </div>
     </div>
@@ -96,7 +102,35 @@ const linkedInIconHtml = getIconHtml("linkedin-in");
   .button-container {
     display: inline-flex;
     flex-direction: row;
-    gap: var(--space-5);
+    gap: var(--space-3);
+  }
+
+  #linkedin {
+    background-color: var(--linkedin);
+    color: var(--on-linkedin);
+  }
+
+  #linkedin:hover {
+    background-color: oklch(from var(--linkedin) calc(l - 0.08) c h);
+  }
+
+  #linkedin:focus-visible {
+    outline: 2px solid var(--linkedin);
+    outline-offset: 2px;
+  }
+
+  #github {
+    background-color: var(--github);
+    color: var(--on-github);
+  }
+
+  #github:hover {
+    background-color: oklch(from var(--github) calc(l - 0.08) c h);
+  }
+
+  #github:focus-visible {
+    outline: 2px solid var(--github);
+    outline-offset: 2px;
   }
 
   .header-button {
@@ -115,8 +149,18 @@ const linkedInIconHtml = getIconHtml("linkedin-in");
     color: var(--on-accent);
   }
 
+  .outlined {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    background-color: var(--surface-100);
+  }
+
   .header-button:hover {
     background: var(--accent-hover);
+  }
+
+  .outlined:hover {
+    background: oklch(from var(--surface-100) calc(l - 0.08) c h);
   }
 
   .header-button:focus-visible {

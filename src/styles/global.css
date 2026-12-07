@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
 
+  /* App colours */
   --surface-100: #fafaf9;
   --surface-raised: #ffffff;
   --surface-sunken: #f0f0ee;
@@ -12,6 +13,12 @@
   --accent: #1f4e79;
   --accent-hover: #163a5a;
   --on-accent: #ffffff;
+
+  /* Brand colours */
+  --linkedin: #0a66c2;
+  --on-linkedin: #ffffff;
+  --github: #24292f;
+  --on-github: #ffffff;
 
   --font-family-sans:
     "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
