@@ -12,6 +12,7 @@ interface Props {
 const { profilePicture, name, about, jobTitle } = Astro.props;
 const linkedInIconHtml = getIconHtml("linkedin-in");
 const githubIconHtml = getIconHtml("github");
+const resumeIconHtml = getIconHtml("file");
 ---
 
 <header class="page-header">
@@ -27,11 +28,21 @@ const githubIconHtml = getIconHtml("github");
           href="https://www.linkedin.com/in/sean-de-decker-03b4a8221/"
         >
           <Fragment class="icon" set:html={linkedInIconHtml} />
-          <span class="button-text">Contact on LinkedIn</span>
         </a>
         <a class="header-button" id="github" href="https://github.com/sdd2001">
           <Fragment class="icon" set:html={githubIconHtml} />
         </a>
+        <a
+          class="header-button outlined"
+          href="/public/cv/sean_de_decker_cv_english.pdf"
+        >
+          <span class="button-text-outlined">CV (EN)</span>
+        </a>
+        <a
+          class="header-button outlined"
+          href="/public/cv/sean_de_decker_cv_nederlands.pdf"
+        >
+          <span class="button-text-outlined">CV (NL)</span>
         </a>
       </div>
     </div>
