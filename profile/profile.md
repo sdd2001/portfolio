@@ -1,6 +1,6 @@
 ---
 name: "Sean De Decker"
-image: profile.jpg
+image: profile.png
 jobTitle: "Frontend Developer"
 ---
 
